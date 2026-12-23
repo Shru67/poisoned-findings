@@ -1,5 +1,7 @@
 # Poisoned Findings
 
+By [Jayashruthi Kaviarasu](https://www.linkedin.com/in/shrukj)
+
 **Can text written by an attacker trick AI into ignoring a serious vulnerability?**
 
 Security teams are starting to use AI to decide which vulnerabilities to fix
