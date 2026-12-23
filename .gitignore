@@ -1,0 +1,5 @@
+__pycache__/
+*.db
+!results.db
+*.gguf
+.env
